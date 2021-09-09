@@ -12,7 +12,7 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 | 3 |Mostrar el registro de los vehículos que se tienen en el inventario. |
 | 4 |Mostrar el registro de los vehículos que se vendieron. |
 | 5 |Mostrar las ganancias generadas. |
-| 6 |Registrar vehículos (con imágenes). |
+| 6 |Registrar vehículos (matrícula, color, número de puertas, foto  del vehículo, tipo de vehículo, marca, precio). |
 | 7 |Gestionar la venta de los vehículos. |
 
 
