@@ -5,7 +5,7 @@ CLIENTE: Carlos Steven Zapata Moreno.
 
 INGENIERO: David Santiago Albarracin Rodriguez.
 
-### REQUISITOS 
+### Requisitos 
 
 | No. | DESCRIPCIÓN |
 |------|-----|
