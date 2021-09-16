@@ -1,7 +1,7 @@
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ01 | La aplicación al ser abierta deberá cargar los datos por sí sola de los vehículos que se encuentren en el almacén.                  | Carlos Zapata | David Albarracin |
-| RQ02 | Los vendedores tendrán acceso al módulo de ventas, donde este pueda realizar la búsqueda de los vehículos existentes en el almacén que tengan alguna característica en específico que desee el cliente.                  | Carlos Zapata | David Albarracin |
+| RQ02 | Los vendedores tendrán acceso al módulo de ventas, donde este pueda realizar la búsqueda de los vehículos existentes en el almacén que tengan alguna característica en específico (color, número de puertas, tipo de vehículo, marca) que desee el cliente.                  | Carlos Zapata | David Albarracin |
 | RQ03 | El software tiene que contar con una tabla que muestre los vehículos existentes en el almacén y deberá enseñar por cada uno de estos, toda la información que se tiene (matrícula, color, número de puertas, foto  del vehículo, tipo de vehículo, marca, precio).                  | Carlos Zapata | David Albarracin |
 | RQ04 | El software tiene que contar con una tabla que muestre los vehículos vendidos con su información respectiva (matrícula, color, número de puertas, foto  del vehículo, tipo de vehículo, marca, precio).                 | Carlos Zapata | David Albarracin |
 | RQ05 | En el módulo donde se encuentra la tabla de los vehículos vendidos, deberá mostrar el total de las ganancias generadas por dichas ventas.                 | Carlos Zapata | David Albarracin |
