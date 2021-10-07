@@ -1,6 +1,6 @@
 | Código | Nombre | Prioridad |
 |--------|------------------|---------|
-| CU01 | Cargar lista de vehículos |  |
+| CU01 | Cargar lista de vehículos | Alta |
 | CU02 | Buscar vehículos por característica | Media |
 | CU03 | Mostrar lista de vehículos | Alta |
 | CU04 | Mostrar lista de vehículos vendidos | Alta |
