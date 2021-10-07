@@ -1,2 +1,2 @@
 | Código | Nombre | Prioridad |
-| CU01 | 
+| CU01 | | |
