@@ -1,9 +1,9 @@
 | Código | Nombre | Prioridad |
 |--------|------------------|---------|
 | CU01 | Cargar lista de vehículos |  |
-| CU02 | Buscar vehículos por característica | |
-| CU03 | Mostrar lista de vehículos | |
-| CU04 | Mostrar lista de vehículos vendidos | |
-| CU05 | Mostrar ganancias | | 
-| CU06 | Ingresar vehículo | |
-| CU07 | Vender vehículo | | 
+| CU02 | Buscar vehículos por característica | Media |
+| CU03 | Mostrar lista de vehículos | Alta |
+| CU04 | Mostrar lista de vehículos vendidos | Alta |
+| CU05 | Mostrar ganancias | Media | 
+| CU06 | Ingresar vehículo | Alta |
+| CU07 | Vender vehículo | Alta | 
