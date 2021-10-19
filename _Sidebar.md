@@ -2,7 +2,7 @@
 #### Análisis
 * [Requisitos](Home)
 * [Requerimientos](Requerimientos)
-* [Casos De Uso](Casos)
+* [Casos De Uso](Casos de uso)
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
