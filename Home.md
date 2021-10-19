@@ -16,4 +16,11 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 | 6 |Registrar vehículos (matrícula, color, número de puertas, foto  del vehículo, tipo de vehículo, marca, precio). |
 | 7 |Gestionar la venta de los vehículos. |
 
+| Requerimientos | Versión |
+|------|-----|
+| JDK |1.8 o superior|
 
+
+
+#### FASE DE ANALISIS
+* [Listado de Requerimientos](Lista_requerimientos)
