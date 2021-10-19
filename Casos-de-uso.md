@@ -6,3 +6,5 @@
 | [CU04](CU04) | Mostrar ganancias | Media | 
 | [CU05](CU05) | Ingresar vehículo | Alta |
 | [CU06](CU06) | Vender vehículo | Alta | 
+
+https://github.com/Santiago0310/AdministradorConcesionario/issues/1#issuecomment-947125590
