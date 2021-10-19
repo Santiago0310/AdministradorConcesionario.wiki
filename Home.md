@@ -23,4 +23,4 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 
 
 #### FASE DE ANALISIS
-* [Listado de Requerimientos](Lista_requerimientos)
+* [Requerimientos](Lista_requerimientos)
