@@ -7,4 +7,5 @@
 | [CU05](CU05) | Ingresar vehículo | Alta |
 | [CU06](CU06) | Vender vehículo | Alta | 
 
-https://github.com/Santiago0310/AdministradorConcesionario/issues/1#issuecomment-947125590
+
+![Diagrama casos de uso](https://user-images.githubusercontent.com/90292735/137994381-cbb05cea-e731-48ab-90eb-d8cf92dfe53d.jpg)
