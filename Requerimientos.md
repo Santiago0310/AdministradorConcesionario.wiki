@@ -8,4 +8,4 @@
 | RQ06 | Los vendedores podrán seleccionar el vehículo en la tabla de vehículos en almacén, para auto llenar el formulario con los datos (matrícula, tipo de vehículo, marca, precio de venta) junto a los datos del cliente (nombre, cedula) y poder realizar la venta de dicho vehículo.                 | Carlos Zapata | David Albarracin |
 | RQ07 | Los vendedores tendrán acceso al módulo de ventas, donde este podrá realizar la búsqueda de los vehículos existentes en el almacén que tengan alguna característica en específico (color, número de puertas, tipo de vehículo, marca) que desee el cliente.                  | Carlos Zapata | David Albarracin |
 
-* [Requerimientos Firmados](RequerimientosFirmados)
+* [Requerimientos Firmados](Requerimientos_Firmados)
