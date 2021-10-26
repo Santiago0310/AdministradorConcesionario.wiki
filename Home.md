@@ -5,6 +5,12 @@ CLIENTE: Carlos Steven Zapata Moreno.
 
 INGENIERO: David Santiago Albarracin Rodriguez.
 
+| Requerimientos | Versión |
+|------|-----|
+| JDK |1.8 o superior|
+| IDE de desarrollo |Netbeans 8.2|
+| Base de Datos |MySQL|
+
 #### Análisis
 * [Requisitos](Requisitos)
 * [Requerimientos](Requerimientos)
