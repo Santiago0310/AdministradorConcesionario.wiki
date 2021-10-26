@@ -12,6 +12,8 @@
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| IDE de desarrollo |Netbeans 8.2|
+| Base de Datos |MySQL|
 
 
 
