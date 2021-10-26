@@ -19,7 +19,7 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
 * Plan de pruebas
-* Modelo persistencia
+* [Modelo persistencia](Modelo_Persistencia)
 * Mapa de navegación
 #### Construcción
 * Url Entrega
