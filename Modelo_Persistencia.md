@@ -2,7 +2,7 @@ Se usara una base de datos de tipo relacional la cual, almacenara los datos de l
 
 Las tablas que se usaran para este proyecto son las siguientes:
 
-##Clientes 
+## Clientes 
 cedula int(9)
 nombre varchar(10)
 matricula Varchar(6)
