@@ -10,7 +10,7 @@ Las tablas que se usaran para este proyecto son las siguientes:
 
 - matricula Varchar(6)
 
-- primary key(cedula)
+primary key(cedula)
 
 # Vehiculos
 - matricula varchar(6)
@@ -27,4 +27,4 @@ Las tablas que se usaran para este proyecto son las siguientes:
 
 - precioVenta bigint(9)
 
-- primary key(matricula)
+primary key(matricula)
