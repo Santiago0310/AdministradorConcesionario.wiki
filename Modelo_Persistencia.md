@@ -12,4 +12,12 @@ Las tablas que se usaran para este proyecto son las siguientes:
 
 - primary key(cedula)
 
-## Clientes
+# Vehiculos
+matricula varchar(6)
+marca varchar(10)
+color varchar(10)
+numPuertas int(6)
+tipoVehiculo varchar(10)
+precioCompra bigint(9)
+precioVenta bigint(9)
+primary key(matricula)
