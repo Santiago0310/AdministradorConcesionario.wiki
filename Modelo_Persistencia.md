@@ -1,0 +1,1 @@
+Se usara una base de datos de tipo relacional la cual, almacenara los datos de los clientes y vehículos que se registren. Para esto se usara MySQL como motor
