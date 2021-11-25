@@ -1,1 +1,1 @@
-https://github.com/Santiago0310/AdministradorConcesionario/issues/1#issuecomment-979243639
+![Modelo Conceptual ](https://user-images.githubusercontent.com/90292735/143455798-17356f0b-16c9-4403-a559-6a2e7b73ae00.png)
