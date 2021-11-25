@@ -22,7 +22,7 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 * [Modelo persistencia](Modelo_Persistencia)
 * Mapa de navegación
 #### Construcción
-* Url Entrega
+* [Url Entrega](Url_Entrega)
 * Resultado de ejecución de pruebas
 * Url Ajustes Pruebas
 #### Implementación 
