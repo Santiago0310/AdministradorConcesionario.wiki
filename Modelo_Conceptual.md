@@ -1,1 +1,1 @@
-![modelo Conceptual Concesionario ](https://user-images.githubusercontent.com/90292735/138346548-877d9174-7012-42df-b0d5-be31dfe62fc5.png)
+https://github.com/Santiago0310/AdministradorConcesionario/issues/1#issuecomment-979243639
