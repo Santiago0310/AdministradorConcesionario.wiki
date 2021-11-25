@@ -18,7 +18,7 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 #### Diseño
 * [Modelo de concepto](Modelo_Conceptual)
 * [Diagrama de clases](Diagrama_Clases)
-* Plan de pruebas
+* [Plan de pruebas](Plan_Pruebas)
 * [Modelo persistencia](Modelo_Persistencia)
 * Mapa de navegación
 #### Construcción
@@ -27,4 +27,4 @@ INGENIERO: David Santiago Albarracin Rodriguez.
 * Url Ajustes Pruebas
 #### Implementación 
 * Url producción
-* Acta de Entrega
+* [Acta de Entrega](Acta_Entrega)
